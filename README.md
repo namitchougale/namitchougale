@@ -42,6 +42,7 @@ An experimental project that turns a paper or cardboard wheel into a controller 
 ![C](https://img.shields.io/badge/C-282331?style=for-the-badge&logo=c&logoColor=9BB5D2)
 ![Java](https://img.shields.io/badge/Java-282331?style=for-the-badge)
 ![SQL](https://img.shields.io/badge/SQL-282331?style=for-the-badge)
+![RUST](https://img.shields.io/badge/Rust-282331?style=for-the-badge)
 
 **Exploring** &nbsp; `Frontend & backend` · `AI` · `Cybersecurity` · `Creative coding`
 
